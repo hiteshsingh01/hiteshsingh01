@@ -89,7 +89,7 @@ flowchart LR
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hiteshsingh01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117" alt="stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hiteshsingh01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117" alt="stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hiteshsingh01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="top langs" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=hiteshsingh01&theme=tokyonight&hide_border=true&background=0d1117" alt="streak" />

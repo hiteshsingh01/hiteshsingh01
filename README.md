@@ -99,16 +99,6 @@ flowchart LR
   <img src="https://github-profile-trophy.vercel.app/?username=hiteshsingh01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="trophies" />
 </div>
 
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hiteshsingh01/hiteshsingh01/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hiteshsingh01/hiteshsingh01/output/github-snake.svg" />
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/hiteshsingh01/hiteshsingh01/output/github-snake-dark.svg" />
-  </picture>
-</div>
-
 ## 🏆 Certifications & Education
 
 - 🎩 **Red Hat Certified System Administrator (RHCSA)**

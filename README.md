@@ -95,10 +95,6 @@ flowchart LR
   <img src="https://streak-stats.demolab.com?user=hiteshsingh01&theme=tokyonight&hide_border=true&background=0d1117" alt="streak" />
 </div>
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hiteshsingh01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="trophies" />
-</div>
-
 ## 🏆 Certifications & Education
 
 - 🎩 **Red Hat Certified System Administrator (RHCSA)**

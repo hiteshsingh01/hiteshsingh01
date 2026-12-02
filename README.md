@@ -1,93 +1,92 @@
+<!-- ================= HEADER ================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:238636&height=220&section=header&text=hitesh%20singh&fontSize=56&fontColor=3fb950&animation=fadeIn&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20Linux%20Enthusiast%20%7C%20Automation&descSize=16&descAlignY=58&descAlign=50" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,50:1f6feb,100:8957e5&height=240&section=header&text=Hitesh%20Singh&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevOps%20Engineer%20%E2%80%A2%20Cloud%20%E2%80%A2%20Kubernetes%20%E2%80%A2%20Automation&descSize=18&descAlignY=60" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=750&height=45&lines=%24+whoami+%E2%86%92+DevOps+Engineer+%26+Linux+Enthusiast;%24+building+CI%2FCD+pipelines+that+ship+safely;%24+containers+%7C+kubernetes+%7C+infrastructure+as+code;%24+RHCSA+certified+%7C+automate+everything" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=45&lines=Building+CI%2FCD+pipelines+that+ship+safely;Containerizing+everything+with+Docker+%26+Kubernetes;Infrastructure+as+Code+with+Terraform+%26+Ansible;Red+Hat+Certified+System+Administrator+(RHCSA)" alt="Typing SVG" />
 </a>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=hiteshsingh01&label=PROFILE+VIEWS&color=238636&style=for-the-badge&labelColor=0d1117" alt="views" />
-  <a href="https://www.linkedin.com/in/hiteshsingh01"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=3fb950" alt="LinkedIn" /></a>
-  <a href="mailto:hiteshsingh2k4@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/RHCSA-CERTIFIED-0d1117?style=for-the-badge&logo=redhat&logoColor=3fb950" alt="RHCSA" />
-  <img src="https://img.shields.io/badge/JAIPUR-INDIA-0d1117?style=for-the-badge&logo=googlemaps&logoColor=3fb950" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=hiteshsingh01&label=PROFILE%20VIEWS&color=1f6feb&style=for-the-badge" alt="views" />
+  <a href="https://www.linkedin.com/in/hiteshsingh01"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hiteshsingh2k4@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/RHCSA%20CERTIFIED-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="RHCSA" />
+  <img src="https://img.shields.io/badge/JAIPUR%2C%20INDIA-8957e5?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 </p>
 
 </div>
 
 ---
 
-## `> whoami`
+## `whoami`
 
 ```console
-hitesh@linux:~$ cat about.yaml
+hitesh@devops:~$ cat about.yaml
 name: Hitesh Singh
 role: DevOps Engineer
-location: Jaipur, India
 focus: [CI/CD, Containers, Kubernetes, IaC, Monitoring]
 certified: RHCSA
-motto: "Automate the path from commit to production."
+hitesh@devops:~$ echo $MOTTO
+"Automate the path from commit to production."
 ```
 
-## `> what_i_do`
+## What I do
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%">
       <h3>⚙️ CI/CD</h3>
       Azure DevOps pipelines, branch policies, PR validation, approval gates, SonarQube quality gates
     </td>
-    <td width="50%" valign="top">
+    <td width="50%">
       <h3>🐳 Containers</h3>
       Dockerfiles and container images for Node.js apps, managed containerized deployments
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%">
       <h3>☸️ Kubernetes</h3>
       Pods, Deployments, Services, and troubleshooting of deployments, networking and pod health
     </td>
-    <td width="50%" valign="top">
-      <h3>🌐 Networking & Data</h3>
+    <td width="50%">
+      <h3>🌐 Data & Networking</h3>
       On-prem MongoDB master–slave HA cluster, subnetting, routing, TCP/IP, OSI, packet-flow analysis
     </td>
   </tr>
 </table>
 
-## `> tech_stack`
+## Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,terraform,ansible,jenkins,githubactions,linux,nginx,prometheus,grafana,postgres,mysql,mongodb,redis,bash,git&perline=10&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,terraform,ansible,jenkins,githubactions,linux,nginx,apache,prometheus,grafana,postgres,mysql,mongodb,redis,rabbitmq,kafka,bash,git&perline=11" alt="Tech stack" />
 
 </div>
 
 <details>
-<summary><b>$ ls --more skills/</b></summary>
-<br/>
+<summary><b>Full skill list</b></summary>
 
 | Area | Tools |
 |---|---|
-| **Cloud** | AWS · Azure · GCP |
-| **Containers** | Docker · Kubernetes · Helm |
-| **CI/CD** | Azure DevOps · GitHub Actions · Jenkins · Bitbucket Pipelines |
-| **IaC** | Terraform · Ansible |
-| **Databases & Messaging** | PostgreSQL · MySQL · MongoDB · Redis · RabbitMQ · Kafka |
-| **Monitoring** | Prometheus · Grafana · CloudWatch |
-| **Other** | Linux · Nginx · Apache · Git · SSL/TLS |
+| ☁️ **Cloud** | AWS · Azure · GCP |
+| 📦 **Containers** | Docker · Kubernetes · Helm |
+| 🔁 **CI/CD** | Azure DevOps · GitHub Actions · Jenkins · Bitbucket Pipelines |
+| 🏗️ **IaC** | Terraform · Ansible |
+| 🗃️ **Databases & Messaging** | PostgreSQL · MySQL · MongoDB · Redis · RabbitMQ · Kafka |
+| 📈 **Monitoring** | Prometheus · Grafana · CloudWatch |
+| 🐧 **Other** | Linux · Nginx · Apache · Git · SSL/TLS |
 
 </details>
 
-## `> featured_project`
+## Featured project
 
 ### ☁️ Azure DevOps CI/CD — Java Finance Application
 
 Multi-stage **Azure DevOps YAML pipeline** for Java and Node.js applications.
 
 - Automated build → deploy flow with **approval gates** and **artifact versioning**
-- Secure configuration via **Azure Key Vault** and **Azure SQL**
-- Controlled promotion across **Dev → Staging → Production**
+- Secure configuration via **Azure Key Vault** and **Azure SQL**, with controlled promotion across multiple environments
 
 ```mermaid
 flowchart LR
@@ -104,25 +103,27 @@ flowchart LR
     K -.secrets.-> I
 ```
 
-## `> github_stats`
+## GitHub stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hiteshsingh01&show_icons=true&theme=github_dark&hide_border=true&count_private=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hiteshsingh01&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9" alt="top langs" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hiteshsingh01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117" alt="stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hiteshsingh01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="top langs" />
   <br/>
-  <img src="https://streak-stats.demolab.com?user=hiteshsingh01&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E" alt="streak" />
+  <img src="https://streak-stats.demolab.com?user=hiteshsingh01&theme=tokyonight&hide_border=true&background=0d1117" alt="streak" />
+  <br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hiteshsingh01&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117" alt="activity graph" />
+  <br/>
+  <img src="https://github-profile-trophy.vercel.app/?username=hiteshsingh01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="trophies" />
 </div>
 
-## `> credentials && contact`
+## Certifications, education and contact
 
-- **Red Hat Certified System Administrator (RHCSA)**
-- **B.Tech, Computer Science & Engineering** — Arya College of Engineering and IT (2021 – 2025)
+- 🎩 **Red Hat Certified System Administrator (RHCSA)**
+- 🎓 B.Tech, Computer Science & Engineering — Arya College of Engineering and IT (2021 – 2025)
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/hiteshsingh01"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=3fb950" /></a>
-  <a href="mailto:hiteshsingh2k4@gmail.com"><img src="https://img.shields.io/badge/Email_Me-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950" /></a>
+  <a href="https://www.linkedin.com/in/hiteshsingh01"><img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:hiteshsingh2k4@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,50:161b22,100:0d1117&height=100&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1b2a&height=120&section=footer" width="100%" alt="footer" />
